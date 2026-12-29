@@ -1,4 +1,4 @@
 # drako-demo
 This is my first Git Repository 
 <br>
-Author - (Gamer)
+Author - Devbrota (Gamer)
